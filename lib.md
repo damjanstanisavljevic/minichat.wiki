@@ -1,0 +1,1 @@
+lib contains all of the common models and functionalities used by both client and server side.
