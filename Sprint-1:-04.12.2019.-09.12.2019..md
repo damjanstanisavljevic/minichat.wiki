@@ -9,3 +9,8 @@
 
 Only half sprint since we started in the middle of the week.
 Coa, Marko undefined.
+
+# Post sprint notes
+
+@milos94 didn't do anything.
+There is a example implementation of the server, which needs to be improved upon.
