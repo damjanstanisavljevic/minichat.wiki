@@ -15,3 +15,6 @@
 * Strongly type everything, and avoid implicit conversions
 * Prefer using std::string_view over std::string
 * Make member functions constexpr and noexcept whenever possible
+* Write clean code but don't relay on the code being self-explanatory, have a short comment on each function and variable
+* Make comments short, simple and easy to understand. Only explicitly explain things that would not be obvious
+* Don't over comment (eg. comment before each line)
