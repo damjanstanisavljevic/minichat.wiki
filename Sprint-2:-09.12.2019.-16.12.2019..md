@@ -9,3 +9,4 @@
 
 # Post sprint notes
 
+Server implementation not finished because it's more complicated than expected and finishing the test implementation took longer than expected.
