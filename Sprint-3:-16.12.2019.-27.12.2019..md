@@ -9,3 +9,5 @@
 @milos94 on business trip for three days
 
 # Post sprint notes
+
+Sprint was expended to 2 weeks because of the holidays.
